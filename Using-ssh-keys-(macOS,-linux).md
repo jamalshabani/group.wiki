@@ -1,7 +1,6 @@
 # Using ssh-keys for password-less remote login
 
-In all that follows, the **local** system is the computer you use the most frequently (lab machine, your own unix / Mac laptop, …). The **remote** system is another computer on which you 
-In this example, I want to connect to schur (which I will now call the remote system) without password, so I will call my key schur:
+In all that follows, the **local** system is the computer you use the most frequently (lab machine, your own unix / Mac laptop, …). 
 
 ## Generating ssh keys
 ```
@@ -64,3 +63,4 @@ Last login: Thu Apr 25 13:52:13 2024 from 130.113.105.253
 
 Note how you were asked for the _passphrase_ that you setup earlier, not your _password_.
 Next connections should not prompt for a password.
+
