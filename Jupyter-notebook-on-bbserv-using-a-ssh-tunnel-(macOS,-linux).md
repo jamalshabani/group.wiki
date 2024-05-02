@@ -25,3 +25,7 @@ If all goes well, you will see a message similar to the one below in your termin
 open the url `http://localhost:1234/lab?token=<long ASCII chain>` in a browser and the jupyter server homepage should come up.
 
 In order to use firedrake, you will need to select the proper kernel.
+
+## Important notes
+   * Note that it is very important that you quite jupyter properly (`File... Shutdown server`) or you will leave a spurious process running on bbserv.
+   * Since the notebook server run on the login node and not one of the compute nodes, this is not meant for heavy use. Remember that all heavy computations are to be launched on compute nodes using `srun` or `sbatch`
