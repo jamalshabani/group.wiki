@@ -1,11 +1,3 @@
-## One time setup (in order to use firedrake)
-
-Create a new jupyter kernel linked to the firedrake kernel on bbserv:
-```
-bbserv:~ $ module load firedrake/2024-04-10
-bbserv:~ $ python -m ipykernel install --user --name firedrake-2024-04-10
-```
-
 ## Launch the notebook server in a ssh tunnel:
 
 This step is done on the local computer:
@@ -23,10 +15,13 @@ If all goes well, you will see a message similar to the one below in your termin
 ```
 [C 2024-05-02 14:10:50.996 ServerApp] 
     
+
     To access the server, open this file in a browser:
         file:///1/home/bourdinb/.local/share/jupyter/runtime/jpserver-24774-open.html
     Or copy and paste one of these URLs:
         http://localhost:1234/lab?token=<long apha-numerical chain>
         http://127.0.0.1:1234/lab?token=<long apha-numerical chain>
 ```
-open the url `http://localhost:1234/lab?token=<long apha-numerical chain>` in a browser and the jupyter server homepage should come up.
+open the url `http://localhost:1234/lab?token=<long ASCII chain>` in a browser and the jupyter server homepage should come up.
+
+In order to use firedrake, you will need to select the proper kernel.
